@@ -31,14 +31,24 @@ export type ExperienceItem = {
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
-    role: "Full Stack Developer",
-    company: "Broadwing Labs",
-    period: "Apr 2026 - Present - Bengaluru",
+    role: "Backend Developer",
+    company: "Bizzhub Workspaces",
+    period: "Oct 2026 - Present - Bengaluru",
     bullets: [
-      "Built an AI listing-generation system orchestrating **6+** pydantic-ai LLM agents with live web-search and self-validation tools, cutting listing creation from **~2 hours** to under **5 minutes**.",
-      "Built a serverless data-ingestion platform for **Stovekraft (Pigeon)**, integrating Amazon SP-API to normalize **8+** data entities into Postgres with idempotent, replayable backfills.",
-      "Delivered a FastAPI + Next.js ecommerce dashboard for **Stovekraft (Pigeon)** with JWT httpOnly-cookie auth and streaming CSV/XLSX-to-S3 uploads, spanning **~400** commits across **4** services.",
-      "Engineered a generative-image pipeline (GPT-image, rembg cutouts, scene compositing) on async Celery + FastAPI, cutting image-gen cost **~4x** via provider fallbacks and ASIN-level caching.",
+      "Built the room tablet backend for a Node.js/MySQL meeting-room booking platform: cookie-auth display sessions, multi-centre calendars, one live tablet per room and session revocation.",
+      "Built emailed OTP login for the client portal with a durable guess budget and atomic resend limits, plus client-user APIs.",
+      "Added a bookings index with migration, traced clash and credit checks end to end, and delivered the meeting-room cut-over (staff auto-confirm, old write paths closed).",
+      "Led the AWS rebuild of staging and production (EC2, Nginx, PM2), removing unused NAT and load balancers after RDS snapshots; projected to cut the monthly AWS bill **~49%** (about **$100**).",
+    ],
+  },
+  {
+    role: "Full Stack Developer Intern",
+    company: "Broadwing Labs (Dom Ventas)",
+    period: "Apr 2026 - Aug 2026 - Bengaluru",
+    bullets: [
+      "Deployed a production multi-agent system (**6+** pydantic-ai agents) with web-search tool use and self-validation, cutting listing creation from **~2 hours** to under **5 minutes**; validation failures retry through the responsible agent.",
+      "Delivered a distributed platform for an external customer (**Stovekraft/Pigeon**) spanning ingestion, a FastAPI backend, a Next.js frontend and analytics services, **~400** commits, with JWT httpOnly-cookie auth and streaming CSV/XLSX uploads.",
+      "Built a serverless ingestion pipeline (Lambda, SQS, S3) normalizing **8+** Amazon SP-API entities into PostgreSQL with idempotent, replayable backfills; cut dashboard query times up to **3x** via single-pass aggregation and caching.",
     ],
   },
   {
@@ -46,27 +56,10 @@ export const EXPERIENCE: ExperienceItem[] = [
     company: "Logicsoft International",
     period: "Jan 2025 - Apr 2026 - Gurugram",
     bullets: [
-      "Built RAG pipelines and an LLM validation engine, reducing manual QA effort by **40%**.",
-      "Optimised PostgreSQL-heavy APIs and cut p95 latency by **70%** via query tuning and Redis caching.",
-      "Shipped React/Next.js frontend features and raised test coverage with Jest and Playwright.",
-    ],
-  },
-  {
-    role: "Technology Intern",
-    company: "EigenGram",
-    period: "Oct - Dec 2024 - Remote",
-    bullets: [
-      "Built FastAPI services for AI inference pipelines and improved throughput by **25%** through batching.",
-      "Automated deployments with CI/CD pipelines and containerised services with Docker.",
-    ],
-  },
-  {
-    role: "Software Engineer Intern",
-    company: "Volkswagen IT Services",
-    period: "Jul 2023 - Jan 2024 - Pune",
-    bullets: [
-      "Reduced data retrieval time by **50%** via backend optimisations on enterprise platform APIs.",
-      "Delivered new features across agile release cycles in a cross-functional team.",
+      "Reduced API latency by **70%** across multi-tenant Node.js/PostgreSQL services through composite indexing, query plan redesign and N+1 elimination.",
+      "Architected a RAG pipeline (SQLCoder-8B + vector search) behind FastAPI, improving query accuracy by **32%** and replacing a manual analyst workflow for **5+** people.",
+      "Cut app load time by **71%** on a React Native app serving **1,000+** daily users.",
+      "Built a cross-platform TypeScript component library adopted across **3** products, cutting new-screen time by **~40%**.",
     ],
   },
 ];
